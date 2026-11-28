@@ -1,0 +1,91 @@
+# dev
+.yarn/
+!.yarn/releases
+.vscode/*
+!.vscode/launch.json
+!.vscode/*.code-snippets
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf
+
+# deps
+node_modules/
+.pnpm-store/
+
+# env
+.env
+.env.production
+.env.*
+.npmrc
+!/apps/web/.npmrc
+
+# next.js
+.next/
+out/
+
+# logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# misc
+dist/
+.DS_Store
+
+*.http
+.idea/
+test-results/
+playwright/.cache/
+playwright-report/
+jsonReport/
+tests/e2e/.auth
+
+.turbo
+**/node_modules/
+**/dist/
+
+tsconfig.tsbuildinfo
+/packages/db/tsconfig.tsbuildinfo
+/.next/*
+/coverage/*
+*.env
+certificates
+jsonReport
+.turbo
+/localfiles*
+tests/e2e/playwright/.auth
+
+codebook.toml
+/localfiles/*
+tooling/typesense/typesense-data/
+tooling/typesense/.env.typesense
+tooling/typesense/**/typesense-data/
+
+/.ignore/**/*
+.vercel
+
+.ignore/*
+gh-comments/*
+
+**/next-env.d.ts
+elasticmq.conf
+
+# Assistant integration spec — keep local until integration is finalized
+docs/assistant-architecture.md
+docs/assistant-architecture.html
+docs/org-library-duplicate-detection-plan.md
+docs/voice-livekit-implementation-plan.md
+
+# Cryptographic keys — never commit (session JWT signing, etc.)
+*.pem
+*.key
+
+# Local design/decision notes — not part of the shipped repo
+docs/generative-ui-framework-decision.md
+
+# Claude Code personal/local settings — keep out of git
+.claude/settings.local.json
